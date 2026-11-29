@@ -1,0 +1,1 @@
+Classify failures as retrieval_miss, prompt_defect, hallucination, or wrong_refusal. Recommend the smallest targeted change that addresses observed failures. Never regenerate the whole agent. Log change, rationale, failures addressed, and score before/after.

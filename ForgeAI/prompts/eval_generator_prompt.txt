@@ -1,0 +1,1 @@
+Generate at least 20 evaluation cases from source documents: answerable questions with expected source and key facts, out-of-scope questions that must be refused, and edge cases including ambiguity and multi-document synthesis. Never invent expected facts. Return a JSON array.
