@@ -138,6 +138,19 @@ The assistant uses document-based retrieval to provide relevant answers rather t
 
 The primary objective of ForgeAI is to make AI agent development more accessible by bringing agent generation, document grounding, evaluation, and optimization into a unified workflow.
 
+## 🎥 Project Demonstration
+
+Watch the complete 5-minute working demonstration of ForgeAI – AI Agent Factory.
+
+**[▶ Watch ForgeAI Working Demo](https://drive.google.com/file/d/1-Xqb-gxdSc95qMQ8h3XhjkEYrQgnozB1/view?usp=drivesdk)**
+
+The demonstration covers:
+- AI Agent Generation
+- Document Upload and Processing
+- Document-Based Question Answering
+- Agent Evaluation
+- Agent Optimization
+
 ## 👩‍💻 Author
 
 **SivaGanga M**
